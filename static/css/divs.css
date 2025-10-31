@@ -1,0 +1,16 @@
+.cars{
+    background-color: blue;
+    padding: 20px;
+    margin: 20px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    border: 2px dotted black;
+    text-align: center;
+    color: white;
+}
+.fruits{
+    background-color: red;
+    padding: 25px;
+    margin: 15px;
+    border: 3px solid chartreuse;
+    text-align: center;
+}

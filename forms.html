@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="static/css/forms.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration</title>
+</head>
+<body>
+    <div class="form-box">
+        <h2>Student Registration</h2>
+        <form action="">
+            <label for="fname">First Name:</label>
+            <input type="text" id="fname" name="fname" required placeholder="First Name">
+            <label for="lname">Last Name:</label>
+            <input type="text" id="lname" name="lname" required placeholder="Last Name">
+            <label for="email">Email:</label>
+            <input type="text" id="emai" name="email" required placeholder="email">
+            <label for="dob">Date of Birth:</label>
+            <input type="date" name="dob" id="dob">
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required placeholder="password">
+            <label for="cpass">Confirm Password:</label>
+            <input type="password" id="cpass" name="cpass" required placeholder="Confirm Password">
+            <button type="submit">Submit</button>
+            <label for="course">Course Selection</label>
+            <select name="course" id="course">
+                <option value="js">Javascript</option>
+                <option value="react">Reactjs</option>
+                <option value="cybsec">Cyber Security</option>
+                <option value="django">Django</option>
+            </select>
+        </form>
+    </div>
+</body>
+</html>
